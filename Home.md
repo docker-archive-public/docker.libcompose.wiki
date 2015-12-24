@@ -1,0 +1,11 @@
+## Libcompose Project Planning
+
+The **Libcompose Project** uses an [Open-Source Planning Process](https://github.com/docker/libcompose/wiki/Open-Source-Planning-Process) to define the [Libcompose Roadmap](https://github.com/docker/libcompose/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/docker/libcompose/milestones).
+
+We use a [ZenHub board](https://www.zenhub.io/) to keep track of specific things we are working on and planning to work on. If you're looking for things to work on, stuff in the backlog is a great place to start.
+
+Project Pages define the goals of each Milestone and identify current progress.
+
+| Project Page | Target Date  | Compose Version |  Platform Version |
+|--------------|-------------|----------------|----------------|
+| [Libcompose 1.0.0](https://github.com/docker/compose/wiki/1.0.0-Milestone-Project-Page) | TBD | Compose 1.6.0 |  Docker 1.10.0 |

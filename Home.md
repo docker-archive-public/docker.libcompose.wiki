@@ -8,4 +8,5 @@ Project Pages define the goals of each Milestone and identify current progress.
 
 | Project Page | Target Date  | Compose Version |  Platform Version |
 |--------------|-------------|----------------|----------------|
-| [Libcompose 1.0.0](https://github.com/docker/libcompose/wiki/1.0.0-Milestone-Project-Page) | TBD | Compose 1.6.0 |  Docker 1.10.0 |
+| [Libcompose 0.1.0](https://github.com/docker/libcompose/wiki/0.1.0-Milestone-Project-Page) | 02/04/2016 | Compose 1.6.0 (incomplete) |  Docker 1.10.0 |
+| [Libcompose 1.0.0](https://github.com/docker/libcompose/wiki/1.0.0-Milestone-Project-Page) | TBD | … |  … |
